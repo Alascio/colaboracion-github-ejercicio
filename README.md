@@ -1,3 +1,1 @@
-# Proyecto de colaboración GitHub
-
-Este proyecto servirá para practicar forks y pull requests.
+hola desed el positorio del alumno b
